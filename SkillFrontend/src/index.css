@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(255, 162, 94, 0.2), transparent 34%),
+    radial-gradient(circle at 90% 80%, rgba(53, 152, 219, 0.16), transparent 40%),
+    linear-gradient(180deg, #eef8f7 0%, #f8fcfa 100%);
+}
